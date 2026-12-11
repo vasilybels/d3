@@ -4,3 +4,5 @@ node_modules/
 yarn-error.log
 
 data/citibike/
+
+/gcp-key.json
