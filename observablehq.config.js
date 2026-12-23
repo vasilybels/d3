@@ -1,7 +1,7 @@
 // See https://observablehq.com/framework/config for documentation.
 export default {
   // The app’s title; used in the sidebar and webpage titles.
-  title: "All dashboards",
+  title: "Vasily Belousov",
 
   // The pages and sections in the sidebar. If you don’t specify this option,
   // all pages will be listed in alphabetical order. Listing pages explicitly
@@ -25,6 +25,7 @@ export default {
 
   // The path to the source root.
   root: "src",
+  head: '<link rel="icon" type="image/svg" href="favicon.svg">',
   // header: "", // what to show in the header (HTML)
   sidebar: false, // whether to show the sidebar
   toc: false, // whether to show the table of contents
@@ -46,7 +47,6 @@ export default {
   }
 ,
   pages: [
-    {name: "SONYC visualizations", path: "/sonyc"},
-    {name: "citibike v1", path: "/citibike"} 
+    {name: "SONYC visualizations", path: "/sonyc"}
   ]
 };

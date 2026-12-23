@@ -1,0 +1,304 @@
+{
+  "source_document": "Billboard vs Spotify Comparison.pdf",
+  "region": "U.S.",
+  "charts": {
+    "albums": {
+      "billboard": [
+        {
+          "rank": 1,
+          "title": "I'm the Problem",
+          "artist": "Morgan Wallen"
+        },
+        {
+          "rank": 2,
+          "title": "The Life of a Showgirl",
+          "artist": "Taylor Swift"
+        },
+        {
+          "rank": 3,
+          "title": "The Art of Loving",
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 4,
+          "title": "DeBÍ TiRAR MáS FOToS",
+          "artist": "Bad Bunny"
+        },
+        {
+          "rank": 5,
+          "title": "Dandelion",
+          "artist": "Ella Langley"
+        },
+        {
+          "rank": 6,
+          "title": "K-Pop Demon Hunters",
+          "artist": "Soundtrack"
+        },
+        {
+          "rank": 7,
+          "title": "The Great Divide",
+          "artist": "Noah Kahan"
+        },
+        {
+          "rank": 8,
+          "title": "Iceman",
+          "artist": "Drake"
+        },
+        {
+          "rank": 9,
+          "title": "Arirang",
+          "artist": "BTS"
+        },
+        {
+          "rank": 10,
+          "title": "you seem pretty sad for a girl so in love",
+          "artist": "Olivia Rodrigo"
+        }
+      ],
+      "spotify": [
+        {
+          "rank": 1,
+          "title": "I'm the Problem",
+          "artist": "Morgan Wallen"
+        },
+        {
+          "rank": 2,
+          "title": "The Great Divide",
+          "artist": "Noah Kahan"
+        },
+        {
+          "rank": 3,
+          "title": "Dandelion",
+          "artist": "Ella Langley"
+        },
+        {
+          "rank": 4,
+          "title": "you seem pretty sad for a girl so in love",
+          "artist": "Olivia Rodrigo"
+        },
+        {
+          "rank": 5,
+          "title": "DeBÍ TiRAR MáS FOToS",
+          "artist": "Bad Bunny"
+        },
+        {
+          "rank": 6,
+          "title": "The Art of Loving",
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 7,
+          "title": "Octane",
+          "artist": "Don Toliver"
+        },
+        {
+          "rank": 8,
+          "title": "Iceman",
+          "artist": "Drake"
+        },
+        {
+          "rank": 9,
+          "title": "Stick Season",
+          "artist": "Noah Kahan"
+        },
+        {
+          "rank": 10,
+          "title": "One Thing At A Time",
+          "artist": "Morgan Wallen"
+        }
+      ]
+    },
+    "songs": {
+      "billboard": [
+        {
+          "rank": 1,
+          "title": "Choosin' Texas",
+          "artist": "Ella Langley"
+        },
+        {
+          "rank": 2,
+          "title": "Man I Need",
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 3,
+          "title": "I Just Might",
+          "artist": "Bruno Mars"
+        },
+        {
+          "rank": 4,
+          "title": "So Easy (To Fall in Love)",
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 5,
+          "title": "The Fate of Ophelia",
+          "artist": "Taylor Swift"
+        },
+        {
+          "rank": 6,
+          "title": "GOLDEN",
+          "artist": "HUNTR/X"
+        },
+        {
+          "rank": 7,
+          "title": "Ordinary",
+          "artist": "Alex Warren"
+        },
+        {
+          "rank": 8,
+          "title": "Dracula",
+          "artist": "Tame Impala & JENNIE"
+        },
+        {
+          "rank": 9,
+          "title": "Be Her",
+          "artist": "Ella Langley"
+        },
+        {
+          "rank": 10,
+          "title": "Folded",
+          "artist": "Kehlani"
+        }
+      ],
+      "spotify": [
+        {
+          "rank": 1,
+          "title": "Choosin' Texas",
+          "artist": "Ella Langley"
+        },
+        {
+          "rank": 2,
+          "title": "Earrings",
+          "artist": "Malcolm Todd"
+        },
+        {
+          "rank": 3,
+          "title": "Man I Need",
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 4,
+          "title": "Babydoll",
+          "artist": "Dominic Fike"
+        },
+        {
+          "rank": 5,
+          "title": "Mr. Brightside",
+          "artist": "The Killers"
+        },
+        {
+          "rank": 6,
+          "title": "DtMF",
+          "artist": "Bad Bunny"
+        },
+        {
+          "rank": 7,
+          "title": "Stateside + Zara Larsson",
+          "artist": "PinkPantheress, Zara Larsson"
+        },
+        {
+          "rank": 8,
+          "title": "Be Her",
+          "artist": "Ella Langley"
+        },
+        {
+          "rank": 9,
+          "title": "So Easy (To Fall in Love)",
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 10,
+          "title": "End of Beginning",
+          "artist": "Djo"
+        }
+      ]
+    },
+    "artists": {
+      "billboard": [
+        {
+          "rank": 1,
+          "artist": "Taylor Swift"
+        },
+        {
+          "rank": 2,
+          "artist": "Bad Bunny"
+        },
+        {
+          "rank": 3,
+          "artist": "Bruno Mars"
+        },
+        {
+          "rank": 4,
+          "artist": "Olivia Dean"
+        },
+        {
+          "rank": 5,
+          "artist": "BTS"
+        },
+        {
+          "rank": 6,
+          "artist": "Michael Jackson"
+        },
+        {
+          "rank": 7,
+          "artist": "Sombr"
+        },
+        {
+          "rank": 8,
+          "artist": "Justin Bieber"
+        },
+        {
+          "rank": 9,
+          "artist": "Drake"
+        },
+        {
+          "rank": 10,
+          "artist": "Ariana Grande"
+        }
+      ],
+      "spotify": [
+        {
+          "rank": 1,
+          "artist": "Bad Bunny"
+        },
+        {
+          "rank": 2,
+          "artist": "Drake"
+        },
+        {
+          "rank": 3,
+          "artist": "Taylor Swift"
+        },
+        {
+          "rank": 4,
+          "artist": "The Weeknd"
+        },
+        {
+          "rank": 5,
+          "artist": "BTS"
+        },
+        {
+          "rank": 6,
+          "artist": "Justin Bieber"
+        },
+        {
+          "rank": 7,
+          "artist": "Bruno Mars"
+        },
+        {
+          "rank": 8,
+          "artist": "Ariana Grande"
+        },
+        {
+          "rank": 9,
+          "artist": "Arijit Singh"
+        },
+        {
+          "rank": 10,
+          "artist": "Michael Jackson"
+        }
+      ]
+    }
+  }
+}
